@@ -1,0 +1,55 @@
+/* ── Tutorial MVC — Custom Styles (TailwindCSS supplement) ─────── */
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+/* Form focus ring animation */
+.form-input:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Button press effect */
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+/* Textarea auto-grow helper */
+textarea.form-input {
+    min-height: 8rem;
+}
+
+/* Flash message entrance */
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.bg-red-500\/20,
+.bg-green-500\/20 {
+    animation: slideDown 0.25s ease-out;
+}
+
+/* Post card hover */
+.bg-\[\#1e293b\].rounded-xl {
+    transition: border-color 0.2s ease;
+}
+.bg-\[\#1e293b\].rounded-xl:hover {
+    border-color: rgba(59, 130, 246, 0.25);
+}
+
+/* Selection color */
+::selection {
+    background: rgba(59, 130, 246, 0.35);
+    color: #fff;
+}
